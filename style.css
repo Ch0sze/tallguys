@@ -317,6 +317,7 @@ body{
     margin-top: 50px;
 }
 .faq-item {
+    padding: 0 19px;
     margin-bottom: 14px;
     border-radius: 3px;
     overflow: hidden;
@@ -347,6 +348,7 @@ body{
 
 .faq-content {
     max-height: 0;
+    max-width: 462px;
     transition: max-height 0.3s ease-out;
     background-color: #f4f4f44d;
     padding: 0 19px;
